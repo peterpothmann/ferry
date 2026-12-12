@@ -1,0 +1,7 @@
+/ferry
+/ferry.exe
+/dist/
+*.test
+*.out
+*.exe~
+*.exe

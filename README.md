@@ -1,8 +1,11 @@
 <p align="center"><img src="assets/logo.svg" width="140" alt="ferry logo"></p>
 
 `ferry` is a two-pane file manager for the terminal: your computer on the left, a server over SSH/SFTP on the
-right. Without a server, both sides show local directories. It is made for daily work between a Windows PC and
-a Linux cluster.
+right. It copies files between both sides like `scp` and shows both directories while you work. Without a
+server, both sides show local directories. It is made for daily work between a Windows PC and a Linux cluster.
+
+`ferry` is tested only with Windows on the local side and a Linux cluster as the server. It also builds for
+Linux and macOS, but it has not been tested there.
 
 <p align="center"><img src="assets/screenshot.png" alt="ferry with a local directory on the left and a server directory on the right"></p>
 

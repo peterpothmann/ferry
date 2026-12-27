@@ -68,7 +68,7 @@ func Markdown(name string, data []byte, style string, width int, light bool) Doc
 var (
 	emptySGR   = regexp.MustCompile(`(?:\x1b\[[0-9;]*m)+\x1b\[0m`)
 	resets     = regexp.MustCompile(`(?:\x1b\[0m)+`)
-	listItem   =regexp.MustCompile(`^\s*([-*+]|\d{1,9}[.)])\s+\S`)
+	listItem   = regexp.MustCompile(`^\s*([-*+]|\d{1,9}[.)])\s+\S`)
 	blockStart = regexp.MustCompile(`^\s*([-*+]\s|\d{1,9}[.)]\s|#|>|\||` + "```" + `|~~~|<|$)`)
 	fence      = regexp.MustCompile(`^\s*(` + "```" + `|~~~)`)
 )
